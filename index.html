@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madame Bovary - Lectura</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="paper-texture"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="title">MADAME BOVARY</h1>
+            <p class="subtitle">Gustave Flaubert</p>
+        </header>
+
+        <div class="libby-info">
+            <p>Los libros, revistas y audiolibros están alojados en la plataforma Libby.</p>
+            <br>
+            <p>Debes descargar la aplicación de <strong>Libby</strong> e iniciar sesión con tu cuenta <strong>Inacap</strong></p>
+        </div>
+
+        <div class="author-info">
+            <h4>Sobre Gustave Flaubert</h4>
+            <p>Novelista francés (1821-1880), figura clave del realismo literario y autor de una de las obras maestras de la literatura universal.</p>
+        </div>
+
+        <div class="books-container">
+            <div class="book-option" onclick="selectAudiobook()">
+                <span class="book-icon">🎧</span>
+                <h2 class="book-title">Audiolibro</h2>
+                <p class="book-description">
+                    Escucha la obra completa
+                </p>
+                <button class="book-button">Escuchar</button>
+            </div>
+
+            <div class="book-option" onclick="selectEbook()">
+                <span class="book-icon">📖</span>
+                <h2 class="book-title">Libro Digital</h2>
+                <p class="book-description">
+                    Lee el libro en formato digital
+                </p>
+                <button class="book-button">Leer</button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p><script>document.write(new Date().getFullYear())</script>. Biblioteca y área académica.</p>
+        </footer>
+    </div>
+
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Cargando tu experiencia de lectura...</p>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
